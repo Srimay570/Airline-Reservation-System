@@ -1,1 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SKYLINK Airline Reservation System" />
+  <title>SKYLINK | Airline Reservation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">✈</span><span>SKY<span>LINK</span><small>FLY BEYOND</small></span></a>
+  <nav><a href="#search">Book a flight</a><a href="#manage">Manage booking</a><a href="#about">About</a></nav>
+  <a class="nav-cta" href="#search">Plan your trip <span>↗</span></a>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><span></span> YOUR JOURNEY, OUR PRIORITY</div>
+      <h1>The world is<br><em>closer</em> than you think.</h1>
+      <p>Discover new destinations and book your next journey with a smoother, simpler flying experience.</p>
+      <a class="hero-link" href="#search">Explore flights <span>→</span></a>
+    </div>
+    <div class="hero-visual">
+      <div class="sun"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="plane">✈</div><div class="destination-tag"><small>YOUR NEXT DESTINATION</small><strong>Everywhere.</strong></div>
+      <div class="flight-stamp">SKYLINK<br><b>✦</b><br>EST. 2026</div>
+    </div>
+    <div class="hero-bottom"><span>01 / 03</span><span>MADE FOR THE WAY YOU TRAVEL</span><span>SCROLL TO EXPLORE ↓</span></div>
+  </section>
+
+  <section class="booking-section" id="search">
+    <div class="section-heading"><div><div class="eyebrow">LET'S GET YOU THERE</div><h2>Where to next?</h2></div><span class="section-note">BOOK YOUR FLIGHT IN A FEW STEPS</span></div>
+    <form id="searchForm" class="search-panel">
+      <label>FROM <span class="field-icon">⌖</span><input id="from" placeholder="City or airport" value="Kolkata" required></label>
+      <div class="swap">⇄</div>
+      <label>TO <span class="field-icon">⌖</span><input id="to" placeholder="Where to?" value="Delhi" required></label>
+      <label>DEPARTURE <span class="field-icon">▦</span><input id="date" type="date" required></label>
+      <label>PASSENGERS <span class="field-icon">♙</span><select id="passengers"><option value="1">1 Passenger</option><option value="2">2 Passengers</option><option value="3">3 Passengers</option><option value="4">4 Passengers</option><option value="5">5 Passengers</option></select></label>
+      <button class="primary-btn search-btn" type="submit">Search flights <span>→</span></button>
+    </form>
+    <div id="results" class="results"></div>
+  </section>
+
+  <section class="manage-section" id="manage">
+    <div><div class="eyebrow">ALREADY BOOKED?</div><h2>Your trip, in your hands.</h2><p>Look up your itinerary using your booking reference, or find bookings by email.</p></div>
+    <div class="manage-card">
+      <form id="pnrForm"><label>BOOKING REFERENCE (PNR)<input id="pnrInput" placeholder="e.g. SKYAB12CD" required></label><button class="dark-btn">Find booking →</button></form>
+      <form id="emailForm"><label>PASSENGER EMAIL<input id="emailInput" type="email" placeholder="you@example.com" required></label><button class="outline-btn">View my bookings →</button></form>
+    </div>
+    <div id="manageResult"></div>
+  </section>
+
+  <section class="why-section" id="about">
+    <div class="eyebrow">THE SKYLINK DIFFERENCE</div><h2>Good journeys start<br>with <em>great experiences.</em></h2>
+    <div class="feature-grid">
+      <article><span>01</span><h3>Simple booking</h3><p>A clear booking flow from flight search to your e-ticket.</p></article>
+      <article><span>02</span><h3>Your seat, your choice</h3><p>Explore seat availability and choose the spot that suits you.</p></article>
+      <article><span>03</span><h3>All in one place</h3><p>Retrieve your booking and manage your trip with your PNR.</p></article>
+    </div>
+  </section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">✈</span><span>SKY<span>LINK</span><small>FLY BEYOND</small></span></a><p>© 2026 SKYLINK AIRWAYS · STUDENT PROJECT PROTOTYPE</p><a href="#search">BACK TO TOP ↑</a></footer>
+
+<div class="modal hidden" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card"><button class="modal-close" id="closeModal" aria-label="Close">×</button><div class="eyebrow">COMPLETE YOUR RESERVATION</div><h2 id="modalTitle">Choose your seat.</h2><div id="modalContent"></div></div>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<script src="/app.js"></script>
+</body></html>
 
